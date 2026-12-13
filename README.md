@@ -339,5 +339,5 @@ class MyAgent(BaseAgent):
 
 ## Author
 
-**Md. Abdullah Turag Sarkar**  
-[GitHub](https://github.com/turagsarkar) · [LinkedIn](https://linkedin.com/in/turagsarkar) · [Portfolio](https://turagsarkar.github.io/protfolio/)
+**Md. Asif Shahriar Arpon**
+[GitHub](https://github.com/Arpon13) · [LinkedIn](https://www.linkedin.com/in/md-asif-shahriar-arpon-71240a417/) · [Portfolio](https://arpon-portfolio.vercel.app/)
